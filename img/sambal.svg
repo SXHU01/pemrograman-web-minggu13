@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#9b2226"/>
+  <circle cx="160" cy="85" r="42" fill="#f4a261" opacity="0.85"/>
+  <text x="160" y="158" font-family="Segoe UI, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Sambal Bawang Botol</text>
+</svg>
