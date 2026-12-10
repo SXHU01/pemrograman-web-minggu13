@@ -10,7 +10,7 @@
 
 ## 1. Cara Menjalankan Proyek
 ```bash
-cd Tugas_Minggu13_UMKM
+cd folder_proyek
 python -m http.server 8013
 ```
 Buka browser dan kunjungi `http://localhost:8013`.
